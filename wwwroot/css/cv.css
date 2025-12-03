@@ -1,0 +1,196 @@
+/*!*!* General body *!*!*/
+/*!*body {*!*/
+/*!*    font-family: Arial, sans-serif;*!*/
+/*!*    margin: 0;*!*/
+/*!*    background: #f4f4f4;*!*/
+/*!*    color: #111;*!*/
+/*!*}*!*/
+
+/*!*!* Main CV container *!*!*/
+/*!*.cv-container {*!*/
+/*!*    max-width: 1000px;*!*/
+/*!*    margin: 2rem auto;*!*/
+/*!*    background: #fff;*!*/
+/*!*    box-shadow: 0 0 15px rgba(0,0,0,0.1);*!*/
+/*!*}*!*/
+
+/*!*!* Top section with photo + info *!*!*/
+/*!*.top-section {*!*/
+/*!*    display: flex;*!*/
+/*!*    background-color: #034694; !* Chelsea blue *!*!*/
+/*!*    color: #fff;*!*/
+/*!*    padding: 2rem;*!*/
+/*!*}*!*/
+
+/*!*.photo-placeholder {*!*/
+/*!*    flex: 1;*!*/
+/*!*    background: #ccc; !* placeholder grey *!*!*/
+/*!*    margin-right: 2rem;*!*/
+/*!*    min-height: 150px;*!*/
+/*!*}*!*/
+
+/*!*.top-info {*!*/
+/*!*    flex: 2;*!*/
+/*!*}*!*/
+
+/*!*.top-info h1 {*!*/
+/*!*    margin: 0;*!*/
+/*!*    font-size: 2rem;*!*/
+/*!*}*!*/
+
+/*!*.top-info h2 {*!*/
+/*!*    margin-top: 0.2rem;*!*/
+/*!*    font-size: 1.2rem;*!*/
+/*!*    color: #e0e0e0;*!*/
+/*!*}*!*/
+
+/*!*.top-info p {*!*/
+/*!*    margin-top: 1rem;*!*/
+/*!*    line-height: 1.5;*!*/
+/*!*}*!*/
+
+/*!*!* Bottom section: sidebar + main body *!*!*/
+/*!*.bottom-section {*!*/
+/*!*    display: flex;*!*/
+/*!*}*!*/
+
+/*!*!* Sidebar *!*!*/
+/*!*.sidebar {*!*/
+/*!*    width: 250px;*!*/
+/*!*    background: #258cfb;*!*/
+/*!*    color: #fff;*!*/
+/*!*    padding: 2rem 1rem;*!*/
+/*!*    flex-shrink: 0;*!*/
+/*!*}*!*/
+
+/*!*.sidebar h3 {*!*/
+/*!*    border-bottom: 1px solid #fff;*!*/
+/*!*    padding-bottom: 0.3rem;*!*/
+/*!*    margin-top: 1rem;*!*/
+/*!*}*!*/
+
+/*!*.sidebar p, .sidebar a {*!*/
+/*!*    margin: 0.3rem 0;*!*/
+/*!*    color: #fff;*!*/
+/*!*    text-decoration: none;*!*/
+/*!*}*!*/
+
+/*!*.sidebar ul {*!*/
+/*!*    list-style-type: disc;*!*/
+/*!*    padding-left: 1rem;*!*/
+/*!*}*!*/
+
+/*!*!* Main body *!*!*/
+/*!*.main-body {*!*/
+/*!*    flex: 1;*!*/
+/*!*    padding: 2rem;*!*/
+/*!*}*!*/
+
+/*!*.main-body h3 {*!*/
+/*!*    font-size: 1.2rem;*!*/
+/*!*    border-bottom: 2px solid #258cfb;*!*/
+/*!*    padding-bottom: 0.2rem;*!*/
+/*!*    margin-bottom: 0.5rem;*!*/
+/*!*}*!*/
+
+/*!*.job, .edu, .certificates, .projects, .achievements {*!*/
+/*!*    margin-bottom: 1rem;*!*/
+/*!*}*!*/
+
+/*!*.job h4, .edu h4 {*!*/
+/*!*    margin: 0.2rem 0;*!*/
+/*!*    font-weight: bold;*!*/
+/*!*}*!*/
+
+/*!*.period {*!*/
+/*!*    display: block;*!*/
+/*!*    font-size: 0.9rem;*!*/
+/*!*    color: #555;*!*/
+/*!*    margin-bottom: 0.3rem;*!*/
+/*!*}*!*/
+
+/*!*hr {*!*/
+/*!*    border: none;*!*/
+/*!*    border-top: 1px solid #ccc;*!*/
+/*!*    margin: 0.5rem 0;*!*/
+/*!*}*!*/
+
+/*!*ul li {*!*/
+/*!*    margin-bottom: 0.3rem;*!*/
+/*!*}*!*/
+/*body {*/
+/*    margin: 0;*/
+/*    font-family: Arial, sans-serif;*/
+/*    background: #ffffff;*/
+/*    color: #333;*/
+/*}*/
+
+/*.cv-container {*/
+/*    max-width: 1200px;*/
+/*    margin: auto;*/
+/*}*/
+
+/*.top-section {*/
+/*    display: flex;*/
+/*    background-color: #034694; !* Chelsea Blue *!*/
+/*    color: #fff;*/
+/*    padding: 20px;*/
+/*}*/
+
+/*.photo-placeholder {*/
+/*    width: 150px;*/
+/*    height: 150px;*/
+/*    background: #ddd;*/
+/*    margin-right: 20px;*/
+/*    border-radius: 10px;*/
+/*}*/
+
+/*.top-info h1 {*/
+/*    margin: 0;*/
+/*    font-size: 2rem;*/
+/*}*/
+
+/*.top-info h2 {*/
+/*    margin: 5px 0;*/
+/*    font-size: 1.2rem;*/
+/*}*/
+
+/*.print-btn-container {*/
+/*    text-align: right;*/
+/*    padding: 10px;*/
+/*}*/
+
+/*.bottom-section {*/
+/*    display: flex;*/
+/*    margin-top: 20px;*/
+/*}*/
+
+/*.sidebar {*/
+/*    width: 30%;*/
+/*    padding: 20px;*/
+/*    border-right: 1px solid #ccc;*/
+/*}*/
+
+/*.main-body {*/
+/*    width: 70%;*/
+/*    padding: 20px;*/
+/*}*/
+
+/*.collapsible {*/
+/*    cursor: pointer;*/
+/*    padding: 10px;*/
+/*    font-weight: bold;*/
+/*    border-bottom: 1px solid #ccc;*/
+/*}*/
+
+/*.collapsible.active {*/
+/*    color: #034694;*/
+/*}*/
+
+/*.content {*/
+/*    max-height: 0;*/
+/*    overflow: hidden;*/
+/*    transition: max-height 0.3s ease;*/
+/*    padding-left: 10px;*/
+/*}*/
+

@@ -1,0 +1,126 @@
+﻿@model net_cv.Models.CvModel
+@{
+    ViewData["Title"] = "CV";
+}
+
+<div class="container mt-4">
+
+    <!-- Top Section: Profile Photo + Name/Role/Summary -->
+    <div class="row align-items-center mb-4">
+        <div class="col-md-4 text-center mb-3 mb-md-0">
+            <img src="~/images/profile/anton.jpg"
+                 class="rounded-circle img-fluid"
+                 style="max-width:250px; height:auto;"
+                 alt="@Model.FullName">
+        </div>
+        <div class="col-md-8">
+            <h1 class="fw-bold">@Model.FullName</h1>
+            <h4 class="text-muted mb-3">@Model.Role</h4>
+            <p>@Model.Summary</p>
+        </div>
+    </div>
+
+    <!-- Education Section -->
+    <div class="card mb-4">
+        <div class="card-body">
+            <h5 class="card-title">Education</h5>
+            @foreach (var edu in Model.Education)
+            {
+                <h6>@edu.Degree – @edu.Institution</h6>
+                <p class="text-muted">@edu.Duration</p>
+                <ul>
+                    @foreach (var detail in edu.Details)
+                    {
+                        <li>@detail</li>
+                    }
+                </ul>
+            }
+        </div>
+    </div>
+
+
+    <!-- Contact Section -->
+    <div class="card mb-4">
+        <div class="card-body">
+            <h5 class="card-title">Contact</h5>
+            <p><strong>Email:</strong> @Model.Email</p>
+            <p><strong>Phone:</strong> @Model.Phone</p>
+            <p><strong>Location:</strong> @Model.Location</p>
+            <p><strong>LinkedIn:</strong> <a href="@Model.LinkedIn" target="_blank">@Model.LinkedIn</a></p>
+            <p><strong>GitHub:</strong> <a href="@Model.GitHub" target="_blank">@Model.GitHub</a></p>
+        </div>
+    </div>
+
+    <!-- Skills Section -->
+    <div class="card mb-4">
+        <div class="card-body">
+            <h5 class="card-title">Skills</h5>
+            <ul>
+                @foreach (var skill in Model.Skills)
+                {
+                    <li>@skill</li>
+                }
+            </ul>
+        </div>
+    </div>
+
+    <!-- Additional Sections (Work Experience, Projects, Achievements) -->
+    @* Add more cards below similarly, e.g.: *@
+    @* Work Experience *@
+    @if (Model.WorkExperience != null && Model.WorkExperience.Count > 0)
+    {
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5 class="card-title">Work Experience</h5>
+                @foreach (var job in Model.WorkExperience)
+                {
+                    <h6>@job.Title – @job.Company</h6>
+                    <p class="text-muted">@job.Location | @job.Duration</p>
+                    <ul>
+                        @foreach (var desc in job.Description)
+                        {
+                            <li>@desc</li>
+                        }
+                    </ul>
+                    <p><small>Contact: @job.Contact</small></p>
+                }
+            </div>
+        </div>
+    }
+
+    @* Projects *@
+    @if (Model.Projects != null && Model.Projects.Count > 0)
+    {
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5 class="card-title">Projects</h5>
+                <ul>
+                    @foreach (var proj in Model.Projects)
+                    {
+                        <li>
+                            <strong>@proj.Title (@proj.Duration)</strong>
+                            <p>@proj.Description</p>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    }
+
+    @* Achievements *@
+    @if (Model.Achievements != null && Model.Achievements.Count > 0)
+    {
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5 class="card-title">Achievements</h5>
+                <ul>
+                    @foreach (var ach in Model.Achievements)
+                    {
+                        <li>@ach</li>
+                    }
+                </ul>
+            </div>
+        </div>
+    }
+
+</div>
